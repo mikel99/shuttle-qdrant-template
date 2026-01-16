@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="KubernetesApiProvider">{}</component>
+  <component name="NodePackageJsonFileManager">
+    <packageJsonPaths />
+  </component>
+  <component name="SbtLocalSettings">
+    <option name="projectSyncType">
+      <map>
+        <entry key="$USER_HOME$/Projects/advanced-scala-code-master" value="PREVIEW" />
+        <entry key="$USER_HOME$/Projects/sbt/cats" value="PREVIEW" />
+        <entry key="$USER_HOME$/Projects/scala/cats" value="PREVIEW" />
+        <entry key="$USER_HOME$/Projects/scala/cats-sbt" value="PREVIEW" />
+        <entry key="$USER_HOME$/Projects/scala/datascience_lectures" value="PREVIEW" />
+        <entry key="$USER_HOME$/Projects/scala/iteratee-master" value="PREVIEW" />
+        <entry key="$USER_HOME$/Projects/scala/mastering_advanced_scala_2" value="PREVIEW" />
+      </map>
+    </option>
+  </component>
+  <component name="ScalaSbtSettings">
+    <option name="customVMPath" />
+  </component>
+</project>
